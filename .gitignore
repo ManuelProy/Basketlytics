@@ -12,7 +12,7 @@ dist/
 *.nbconvert.ipynb
 
 # Datos y salidas
-data/
+data/*
 !data/README.md
 outputs/
 runs/
