@@ -1,0 +1,11 @@
+torch>=2.2
+torchvision>=0.17
+opencv-python>=4.9
+Pillow>=10.2
+numpy>=1.26
+matplotlib>=3.8
+flask>=3.0
+qrcode>=7.4
+clearml>=1.16
+comet_ml>=3.44
+jupyterlab>=4.0

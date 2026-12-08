@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+
+# Notebooks
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Datos y salidas
+data/
+!data/README.md
+outputs/
+runs/
+*.mp4
+*.avi
+*.pt
+*.pth
+
+# Secretos
+.env
+.env.*
+secrets.*
+
+# Herramientas y sistema
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+Thumbs.db
